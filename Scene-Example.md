@@ -1,4 +1,5 @@
-```import { 
+```
+import { 
 	Component, 
 	ElementRef, 
 	Input, 
@@ -64,4 +65,5 @@ export class HomeSceneComponent extends SceneComponent {
 	this.layers.background.addChild(bg);
   }
 
-}```
+}
+```
