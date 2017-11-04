@@ -1,3 +1,20 @@
+Note that in main.component we'd have a 
+```
+	@ViewChild('_r') public _r: ElementRef;
+```
+
+to select the #_r element. 
+
+main.html
+```
+	<renderer #_r [width]="w" [height]="h">
+		<home-scene
+		[renderer]="_r">
+		</home-scene>
+       </renderer>
+```
+
+homeScene.component.js
 ```
 import { 
 	Component, 
