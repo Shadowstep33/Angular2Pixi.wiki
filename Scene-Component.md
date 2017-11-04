@@ -37,9 +37,14 @@ An extensible component that works as a way to manage "scenes" in a game, websit
   fadeOutScene()
 
 //Add functions to be called on click
+//eventStr: string - 'move' | 'click'
+//id: string - unique identifier of the handler
+//fn: function - callback
   registerHandler(eventStr, id, fn)
 
 //Remove functions to be called on click
+//eventStr: string - 'move' | 'click'
+//id: string - unique identifier of the handler
   deregisterCallback(eventStr, id)
 
 //Trigger click handlers
