@@ -1,0 +1,1 @@
+I will be posting more examples and info as I write them up. Consider this document a living, breathing thing. 
