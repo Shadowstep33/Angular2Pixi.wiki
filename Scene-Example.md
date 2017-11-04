@@ -58,7 +58,7 @@ export class HomeSceneComponent extends SceneComponent {
     this.initLayers();
     this.initBackground();
 	
-    this.init(this.layers);
+    this.init();
 	
     this.renderer.pixi.worldStage.addChild(this.mainStage);	
 	
