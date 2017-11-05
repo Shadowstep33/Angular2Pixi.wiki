@@ -1,4 +1,4 @@
-**I will be posting more examples and info as I write them up. Consider this document a living, breathing thing. **
+**I will be posting more examples and info as I write them up. Consider this document a living, breathing thing.**
 
 Angular2Pixi (a2p) is a library for conveniently creating Pixi applications in Angular2. It provides a set of components and providers for including Pixi in your application and making scenes easily. Generally, the flow is as follows:
 
