@@ -1,1 +1,10 @@
-This is a placeholder
+```
+	<sprite
+		[x]="0"
+		[y]="0"
+		scale="1"
+		imgUrl="./assets/image.png"
+		[container]="yourContainer"
+		anim="hover"
+	></sprite>
+```
