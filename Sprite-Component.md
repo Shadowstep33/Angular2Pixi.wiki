@@ -1,3 +1,5 @@
+This is the main player of a2p. It allows you to add sprites to a container. It is suggested for more complex and custom needs to extend this component. Currently, SpriteComponent comes supplied with some built in convenience functions for common animations and actions. 
+
 # Member Variables 
 
 ```
