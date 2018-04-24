@@ -26,3 +26,16 @@ ngOnInit
 //Removes filter from container
 ngOnDestroy
 ```
+
+# Example
+
+```
+
+		<filter-effect
+			[container]="mainStage"
+			filterName="blur"
+			[config]="{
+				blur: 0.5
+			}">
+		</filter-effect>
+```
