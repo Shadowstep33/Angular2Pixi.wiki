@@ -5,6 +5,7 @@ constructor(
 assets: AssetService
 ){
   assets.loader.add('./assets/bunny.png');
+  assets.registerCallback('initialLoad', () => { console.log('Stuffs done loadin yall'); });
   assets.loadAssets();
 }
 ```
