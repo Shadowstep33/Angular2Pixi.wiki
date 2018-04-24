@@ -88,3 +88,16 @@ get y(): number
 //Remove sprite from parent
   ngOnDestroy(){
 ```
+
+# Example
+
+```
+	<sprite
+		[x]="0"
+		[y]="0"
+		scale="1"
+		imgUrl="./assets/image.png"
+		[container]="yourContainer"
+		anim="hover"
+	></sprite>
+```
