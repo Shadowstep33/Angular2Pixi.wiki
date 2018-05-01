@@ -6,11 +6,20 @@ This is the main player of a2p. It allows you to add sprites to a container. It 
 //Callback for click/tap event
   @Input() handleClick = null;
 
-//URL for asset to display
+//URL for sprite to display
   @Input() imgUrl: string = '';
+
+//Frame id for sprite to display (for preloaded assets)
+  @Input() frameName: string = '';
 
 //Scale of sprite
   @Input() scale: number = 1;
+
+//Anchor of sprite
+  @Input() anchor = { x: 0.5, y: 0.5 };
+
+//Anchor of text
+  @Input() tAnchor = { x: 0.5, y: 0.5 };
 
 //Font family name (should text input be added)
   @Input() font: string = "Arial";
