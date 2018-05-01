@@ -25,8 +25,8 @@ export class AppComponent {
   }
   
   ngOnInit(){
-		//Init renderer
-		this.pixi.init(
+    //Init renderer
+    this.pixi.init(
       500,
       500, 
       document.getElementById("worldCanvas") 
