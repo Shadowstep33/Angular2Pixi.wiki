@@ -1,4 +1,4 @@
-a2p is focused on getting up and running with Pixi quickly and easily. We want to take as much off of your mind as possible. So without further ago, here is a working minimal example of rendering a static png. The src code of the entire app can be found [here](https://github.com/Shadowstep33/a2p-demos). 
+a2p is focused on getting up and running with Pixi quickly and easily. We want to take as much off of your mind as possible. So without further ado, here is a working minimal example of rendering a static png. The src code of the entire app can be found [here](https://github.com/Shadowstep33/a2p-demos). 
 
 This wiki page is assuming you have already successfully imported a2p into your application. It also assume you have a png called 'koffing.png' in your assets folder. You can replace that with a path or URL to another file if you so desire.
 
