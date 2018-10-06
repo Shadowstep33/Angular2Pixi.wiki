@@ -16,6 +16,10 @@ And that's it! In (somewhat) of pseudo-code, the above would look like:
 constructor(
 pixi: PixiService
 ){
+}
+
+ngOnInit(){
+
   this.initPixi();
   
   this.assets.loader.add('demo', './assets/demo.json');
